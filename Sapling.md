@@ -34,5 +34,4 @@ If you want to make it fixed, just set _min_'s and _max_'s to the same value.<br
 
 ### Placeable
 You can set where the sapling can be placed. You can add Materials or GroupIDs.<br>
-If you add **ALL** (which is a GroupID defined by the plugin) the sapling can be placed anywhere.<br>
 If placeable_everywhere is true then this has no effect.
