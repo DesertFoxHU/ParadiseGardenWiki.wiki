@@ -18,14 +18,21 @@ sapling:
   #custom_model: 0
   lore:
   - ""
+  placeable_everywhere: true
   placeable:
     - MaterialID or GroupID
 ```
 ***
 
 ## Meaning:
-**material:** Pretty self-explanatory<br><br>
-**grow_time:** You can change the required grow time for the trees (_in seconds_), the time will change for every individual sapling.<br>
-If you want to make it fixed, just set _min_'s and _max_'s to the same value.<br><br>
-**placeable:** You can set where the sapling can be placed. You can add Materials or GroupIDs.<br>
-If you add **ALL** (which is a GroupID defined by the plugin) the sapling can be placed anywhere.
+### Material:
+Pretty self-explanatory<br>
+
+### Grow Time
+You can change the required grow time for the trees (_in seconds_), the time will change for every individual sapling.<br>
+If you want to make it fixed, just set _min_'s and _max_'s to the same value.<br>
+
+### Placeable
+You can set where the sapling can be placed. You can add Materials or GroupIDs.<br>
+If you add **ALL** (which is a GroupID defined by the plugin) the sapling can be placed anywhere.<br>
+If placeable_everywhere is true then this has no effect.
