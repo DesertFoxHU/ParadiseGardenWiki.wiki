@@ -33,5 +33,5 @@ You can change the required grow time for the trees (_in seconds_), the time wil
 If you want to make it fixed, just set _min_'s and _max_'s to the same value.<br>
 
 ### Placeable
-You can set where the sapling can be placed. You can add Materials or GroupIDs.<br>
+You can set where the sapling can be placed. You can add Materials or [GroupID](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/GroupID)s.<br>
 If placeable_everywhere is true then this has no effect.
