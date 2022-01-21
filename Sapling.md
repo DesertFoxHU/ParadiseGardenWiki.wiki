@@ -27,5 +27,5 @@ sapling:
 **material:** Pretty self-explanatory<br><br>
 **grow_time:** You can change the required grow time for the trees (_in seconds_), the time will change for every individual sapling.<br>
 If you want to make it fixed, just set _min_'s and _max_'s to the same value.<br><br>
-**placeable:** You can set where the sapling can be placed. You can add Materials or GroupIDs.<br><br>
-
+**placeable:** You can set where the sapling can be placed. You can add Materials or GroupIDs.<br>
+If you add **ALL** (which is a GroupID defined by the plugin) the sapling can be placed anywhere.
