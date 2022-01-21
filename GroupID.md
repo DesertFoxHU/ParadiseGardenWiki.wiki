@@ -1,7 +1,7 @@
 ### GroupIDs are collections of materials
 ### They are located in _\ParadiseGarden\groupids_
 
-**The plugin automatically generates some GroupID if the groupids directory doesnt exist**<br>
+**The plugin automatically generates some GroupID if the groupids directory doesn't exist**<br>
 
 ### Sample: groupids\DIRTS.yml
 ```
