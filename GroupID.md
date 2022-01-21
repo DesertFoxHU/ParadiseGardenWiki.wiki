@@ -22,6 +22,16 @@ sapling:
 ```
 The example above allows the saplings to be placed on **GRASS_BLOCK, DIRT, COARSE_DIRT, ROOTED_DIRT** and **PODZOL**<br>
 
+### You can even mix them with Materials:
+```
+sapling:
+  placeable_everywhere: false
+  placeable:
+    - COBBLESTONE
+    - DIRTS
+    - STONE
+```
+
 ### The GroupID's name is always same as the yml file name, but if you rename the file dont forget to reload the server
 ### You can create as many GroupIDs as you wish.
 
