@@ -1,5 +1,5 @@
 # Information:
-Values between **< >** means its neccessary to fill it, while **[ ]** means its optional
+Values between `< >` means its neccessary to fill it, while `[ ]` means its optional
 
 # Commands:
 * `/pgarden` - Shows the list of commands
