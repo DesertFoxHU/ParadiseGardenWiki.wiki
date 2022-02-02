@@ -1,5 +1,5 @@
-### MaterialGroups are collections of materials
-### They are located in _\ParadiseGarden\materialGroup_
+MaterialGroups are collections of materials
+They are located in `_\ParadiseGarden\materialGroup_`
 
 **The plugin automatically generates some MaterialGroup if the groupids directory doesn't exist**<br>
 
