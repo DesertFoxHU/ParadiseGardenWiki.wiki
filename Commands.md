@@ -14,7 +14,7 @@ With the exclude tag you can set one material to be not saved into the schematic
 * `/pgarden loadSchematic <TreeID>` - Loads a custom tree's schematic.
 * `/pgarden getSapling <TreeID>` - Gives the sapling of a custom tree.
 * `/pgarden removeAll <TreeID>` - Removes all placed custom trees from everywhere. This only affects trees which grown from saplings.
-* `/pgarden createMaterialGroup <GroupID>` - Creates a new MaterialGroup, see: 
+* `/pgarden createMaterialGroup <GroupID>` - Creates a new MaterialGroup, see: [MaterialGroup](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/MaterialGroup)
 
 # Edit Commands:
 * `/pgarden edit <TreeID>` - Starts a new edit session
