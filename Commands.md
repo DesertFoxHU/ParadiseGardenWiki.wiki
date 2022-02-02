@@ -17,6 +17,6 @@ With the exclude tag you can set one material to be not saved into the schematic
 * `/pgarden createMaterialGroup <GroupID>` - Creates a new MaterialGroup, see: [MaterialGroup](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/MaterialGroup)
 
 # Edit Commands:
-* `/pgarden edit <TreeID>` - Starts a new edit session, see: [Edit Sessions](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Edit-Sessions]
+* `/pgarden edit <TreeID>` - Starts a new edit mode, see: [Edit Mode](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Edit-Sessions]
 * `/pgarden setSaplingLocation` - Sets the `sapling` point of a custom tree. This is the point where the schematic will start to build itself.
 * `/pgarden edit quit` - Exits edit mode
