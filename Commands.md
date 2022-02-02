@@ -18,4 +18,4 @@ With the exclude tag you can set one material to be not saved into the schematic
 
 # Edit Commands:
 * `/pgarden edit <TreeID>` - Starts a new edit session
-More about edit sessions and its commands can be found here: 
+More about edit sessions and its commands can be found here: [Edit Sessions](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Edit-Sessions)
