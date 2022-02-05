@@ -34,5 +34,4 @@ block_groups:
     data:
       texture: <string>
 ```
-
-### You can read more from `sapling section` here: 
+You can read more from `sapling section` here: [Sapling](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Sapling)
