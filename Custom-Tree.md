@@ -1,7 +1,7 @@
 Config of custom trees located in `\plugins\ParadiseGarden\types`
 
 They look like this:
-```
+```yaml
 sapling:
   material: <MATERIAL>
   grow_time:
