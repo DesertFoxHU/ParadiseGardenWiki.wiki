@@ -35,3 +35,13 @@ block_groups:
       texture: <string>
 ```
 You can read more from `sapling section` here: [Sapling](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Sapling)
+
+# Block Override section
+```yaml
+blocks_override:
+  enabled: <true/false>
+  make_blocks_breakable: <true/false>
+```
+
+`enabled` - If its true all block's properties will be overwritten
+`make_blocks_breakable` - Sets all of the blocks breakable
