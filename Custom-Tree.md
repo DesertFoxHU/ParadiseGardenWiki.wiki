@@ -1,6 +1,6 @@
 Config of custom trees located in `\plugins\ParadiseGarden\types`
 
-They looks like this:
+They look like this:
 ```
 sapling:
   material: <MATERIAL>
@@ -34,3 +34,5 @@ block_groups:
     data:
       texture: <string>
 ```
+
+### You can read more from `sapling section` here: 
