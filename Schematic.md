@@ -11,6 +11,6 @@ schematic:
     pos2: <X> <Y> <Z>
 ```
 
-`Relative coordinates` - The distance from the center
-`BlockGroup` - The generated BlockGroup which is connected with `BlockGroups` in `\plugins\ParadiseGarden\types`
-`Relative Corners` - As the name mentions only the distance from center is stored, used for determine area of a custom tree.
+`Relative coordinates` - The distance from the center<br>
+`BlockGroup` - The generated BlockGroup which is connected with `BlockGroups` in `\plugins\ParadiseGarden\types`<br>
+`Relative Corners` - As the name mentions only the distance from center is stored, used for determine area of a custom tree.<br>
