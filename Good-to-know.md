@@ -1,2 +1,2 @@
 # Good to know list:
-* Players cant right-click on custom tree's sapling
+* Players can't `right-click` on custom tree's sapling
