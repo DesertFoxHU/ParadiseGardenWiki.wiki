@@ -38,4 +38,4 @@ If you want to make the time `fixed`, just set `min`'s and `max`'s to the same v
 
 ### Placeable
 You can set where the sapling can be placed. You can add `Material`s or [MaterialGroup](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/MaterialGroup)s.<br>
-If placeable_everywhere is `true` then this will be `ignored`.
+If `placeable_everywhere` is `true` then this will be `ignored`.
