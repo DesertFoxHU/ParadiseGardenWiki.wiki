@@ -3,7 +3,7 @@
 ***
 
 Sample code for sapling <br>
-(located in _\plugins\ParadiseGarden\types\<YourCustomTreeID>.yml_ , however you need to create a custom tree first!)
+(located in `_\plugins\ParadiseGarden\types\<YourCustomTreeID>.yml_` , however you need to create a custom tree first!)
 
 ```
 sapling:
