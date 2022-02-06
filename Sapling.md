@@ -33,8 +33,8 @@ You can change the required `grow time` for the trees (in seconds), the time wil
 If you want to make the time `fixed`, just set `min`'s and `max`'s to the same value.<br>
 
 ### Sapling Destroy
-`enabled: <true/false>` - If the value is `true` the sapling can be destroyed like a normal block. **The vanilla non-breakable blocks will remain non-breakable!**
-`drop_sapling: <true/false>` - If the value is `true` the destroyed sapling will be dropped normally.
+`enabled: <true/false>` - If the value is `true` the sapling can be destroyed like a normal block. **The vanilla non-breakable blocks will remain non-breakable!**<br>
+`drop_sapling: <true/false>` - If the value is `true` the destroyed sapling will be dropped normally.<br>
 
 ### Placeable
 You can set where the sapling can be placed. You can add `Material`s or [MaterialGroup](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/MaterialGroup)s.<br>
