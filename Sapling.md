@@ -18,20 +18,24 @@ sapling:
   #custom_model: 0
   lore:
   - ""
+  sapling_destroy:
+    enabled: true
+    drop_sapling: true
   placeable_everywhere: true
   placeable:
     - MaterialID or GroupID
 ```
 ***
-
-## Meaning:
-### Material:
-Pretty self-explanatory<br>
+# Explanation:
 
 ### Grow Time
-You can change the required grow time for the trees (_in seconds_), the time will change for every individual sapling.<br>
-If you want to make it fixed, just set _min_'s and _max_'s to the same value.<br>
+You can change the required `grow time` for the trees (in seconds), the time will be `randomized` for each individual sapling.<br>
+If you want to make the time `fixed`, just set `min`'s and `max`'s to the same value.<br>
+
+### Sapling Destroy
+`enabled: <true/false>` - If the value is `true` the sapling can be destroyed like a normal block. **The vanilla non-breakable blocks will remain non-breakable!**
+`drop_sapling: <true/false>` - If the value is `true` the destroyed sapling will be dropped normally.
 
 ### Placeable
-You can set where the sapling can be placed. You can add Materials or [MaterialGroup](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/MaterialGroup)s.<br>
-If placeable_everywhere is true then this has no effect.
+You can set where the sapling can be placed. You can add `Material`s or [MaterialGroup](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/MaterialGroup)s.<br>
+If placeable_everywhere is `true` then this will be `ignored`.
