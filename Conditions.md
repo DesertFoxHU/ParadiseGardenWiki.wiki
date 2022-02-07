@@ -56,3 +56,7 @@ regenerate:
 With the `OR` the `first line of the condition` sounds like this: `If` the block has neighbours `or` the remaining regenerating blocks count is equals `0` then the statement is `true`.<br>
 
 **Lets summerize:** `If` the block has neighbours `or` the remaining regenerating blocks count is equals `0` and the block count of the tree is greater than `10` **THEN this block is going to be regenerated**
+
+# Some good to know informations:
+* Conditions which are checking lot of blocks (like `[hasNeighbour]`) can be performance heavy
+* The same `conditions` (conditions in `different lines` or seperated by `OR`) calculates everytime. So if you add `[hasNeighbour]` 3 times it will calculate exactly 3 times
