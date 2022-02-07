@@ -42,3 +42,17 @@ regenerate:
 ```
 So above the `condition` looks like this: `Regenerate` this block if it has neighbours `AND` the tree's remaining blocks greater than `10`<br>
 Between `{}` called Placeholders and obviously `>` is an operator
+
+
+***
+
+Now the final part is about the `OR`:
+```yaml
+regenerate:
+  conditions:
+  - '[hasNeighbour] OR {RemainingRegeneratingBlocksCount} = 0'
+  - '{BlockCount} > 10'
+```
+With the `OR` the `first line of the condition` sounds like this: `If` the block has neighbours `or` the remaining regenerating blocks count is equals `0` then the statement is `true`.<br>
+
+**Lets summerize:** `If` the block has neighbours `or` the remaining regenerating blocks count is equals `0` and the block count of the tree is greater than `10` **THEN this block is going to be regenerated**
