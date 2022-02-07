@@ -113,7 +113,7 @@ This way you can have for example a tree with grape and apple looking custom hea
 `min: <floating number>` - Minimum time to regenerate this block in secs, can be floating number, but cant be negative<br>
 `max: <floating number>` - Maximum time to regenerate this block in secs, can be floating number, but cant be negative<br>
 If you dont want to random generate the regenerate time just set `min` and `max` to the same value.<br>
-`chance: <chance between 0-100>` - Chance to regenerate, if its failed the block will wait for another attempt with a number generated within `min` and `max`
+`chance: <chance between 0-100>` - Chance to regenerate, if its failed the block will wait for another attempt with a number generated within `min` and `max`<br>
 `conditions` - Conditions are a bit complex part of the system, so they have its own page: [Conditions](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Conditions)
 
 # Data
