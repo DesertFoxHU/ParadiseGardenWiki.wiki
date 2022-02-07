@@ -31,6 +31,9 @@ block_groups:
       min: <floating number>
       max: <floating number>
       chance: <chance between 0-100>
+      conditions:
+      - 'condition1'
+      - 'condition2 OR condition3'
     data:
       texture: <string>
 ```
@@ -102,6 +105,9 @@ This way you can have for example a tree with grape and apple looking custom hea
       min: <floating number>
       max: <floating number>
       chance: <chance between 0-100>
+      conditions:
+      - 'condition1'
+      - 'condition2 OR condition3'
 ```
 `enabled: <true/false>` - If the value is true the block can regenerate<br>
 `min: <floating number>` - Minimum time to regenerate this block in secs, can be floating number, but cant be negative<br>
