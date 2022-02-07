@@ -1,5 +1,6 @@
 ### Table of contens
 
+> [Good to Know](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Good-to-Know)<br>
 > [Custom Trees](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Custom-Tree)<br>
   >> [Sapling](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Sapling)<br>
   >> [Schematic](https://github.com/DesertFoxHU/ParadiseGardenWiki/wiki/Schematic)<br>
