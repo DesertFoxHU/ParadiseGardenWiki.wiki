@@ -13,6 +13,8 @@
 * `{BlockCount}` - The current count of blocks
 * `{RemainingRegeneratingBlocksCount}` - The remaining (not broken) count of regenerative blocks
 
+### The only accepted order for placeholders is `{PLACEHOLDER} OPERATOR NUMBER`
+
 ***
 # Tutorial
 
@@ -62,3 +64,4 @@ With the `OR` the `first line of the condition` sounds like this: `If` the block
 * Conditions which are checking lot of blocks (like `[hasNeighbour]`) can be performance heavy
 * The same `conditions` (conditions in `different lines` or seperated by `OR`) calculates everytime.<br>
 So if you add `[hasNeighbour]` 3 times it will calculate exactly 3 times
+* Please dont forget the placeholder's order: `{PLACEHOLDER} OPERATOR NUMBER`
