@@ -8,7 +8,7 @@
 * `!=` - Not equals
 
 # Placeholders
-* `{BlockCount}` - The current count of blocks
+* `{BlockCount}` - The current count of existing blocks. However while `blocks regenerating` they also count in.
 * `{RemainingRegeneratingBlocksCount}` - The remaining (not broken) count of regenerative blocks
 
 ***
