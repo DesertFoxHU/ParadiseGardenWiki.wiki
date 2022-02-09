@@ -2,11 +2,9 @@
 * `[hasNeighbour]` - Returns true if the block have any neighbour
 
 # Operators
-* `>` - Lesser
-* `<` - Greater
+* `<` and `>` - Lesser/Greater
 * `=` - Equals
-* `<=` - Greater and equals
-* `>=` - Lesser and equals
+* `<=` and `>=` - Greater and equals/Lesser and equals
 * `!=` - Not equals
 
 # Placeholders
